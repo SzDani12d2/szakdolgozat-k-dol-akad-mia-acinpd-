@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szerkesztő - Kódoló Akadémia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.23.4/full/pyodide.js"></script>
+</head>
+<body id="editor-page">
+    <div class="editor-wrapper">
+        <div class="toolbar">
+            <span id="current-lang">Program minta feladat</span>
+            <div class="toolbar-actions">
+                <button type="button" class="run-btn" onclick="runCode()">Futtatás »</button>
+                <button type="button" class="run-btn save-txt-btn" onclick="mentesTxt()">Mentés .txt-be</button>
+            </div>
+            <a href="index.html" class="back-link">Vissza a főoldalra</a>
+        </div>
+
+        <div class="split-view">
+            <div class="code-section">
+                <textarea id="editor" spellcheck="false" placeholder="Írd ide a kódod..."></textarea>
+            </div>
+            <div class="result-section">
+                <iframe id="preview"></iframe>
+                <div id="console-out"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
